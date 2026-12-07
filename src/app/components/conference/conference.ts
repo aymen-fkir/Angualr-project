@@ -3,12 +3,13 @@ import { DatePipe, NgClass, UpperCasePipe } from '@angular/common';
 import { IConference } from '../../Models/Iconference';
 import { Conferencedetails } from '../conferencedetails/conferencedetails';
 import { Confservice } from '../../services/confservice';
+import { RouterLink, RouterOutlet } from '@angular/router';
 
 
 
 @Component({
   selector: 'app-conference',
-  imports: [UpperCasePipe,DatePipe,NgClass,Conferencedetails],
+  imports: [UpperCasePipe,DatePipe,NgClass,Conferencedetails,RouterLink,RouterOutlet],
   templateUrl: './conference.html',
   styleUrl: './conference.css',
 })

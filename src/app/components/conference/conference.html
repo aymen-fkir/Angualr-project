@@ -40,7 +40,8 @@
                     <button
                     class="btn" [ngClass]="{'btn-available': conference.maxParticipants - conference.nbParticipants > 10, 
                     'btn-limited': conference.maxParticipants - conference.nbParticipants <= 10 && conference.maxParticipants - conference.nbParticipants > 0, 
-                    'btn-full': conference.maxParticipants - conference.nbParticipants === 0}">
+                    'btn-full': conference.maxParticipants - conference.nbParticipants === 0}"
+                    [routerLink]="['inscription', conference.id]">
                     S'inscrire
                     </button>
                 </article>
@@ -50,5 +51,7 @@
         }
            
     </div>
+    <h2>Inscriptions</h2>
+    <router-outlet></router-outlet>
   </div>
 </section>

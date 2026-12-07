@@ -88,4 +88,7 @@ export class Confservice {
  calculate_length(): number{
   return this.conferences.length;
  }
+ getConferenceById(id: number): IConference | null {
+  return this.conferences.find(conf => conf.id === id) || null;
+ }
 }

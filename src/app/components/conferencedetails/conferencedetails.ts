@@ -9,5 +9,4 @@ import { IConference } from '../../Models/Iconference';
 })
 export class Conferencedetails {
   confdetails= input<IConference>();
-  
 }

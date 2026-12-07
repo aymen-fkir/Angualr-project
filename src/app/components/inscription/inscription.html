@@ -1,0 +1,10 @@
+@if(conference(); as conf) {
+  <h3>Détails de la conférence</h3>
+  <p>Id = {{ conf.id }}</p>
+  <p>Titre = {{ conf.title }}</p>
+  <p>Description = {{ conf.description }}</p>
+  <p>Date = {{ conf.date }}</p>
+  <p>Lieu = {{ conf.place }}</p>
+  <p>Nombre maximum de participants = {{ conf.maxParticipants }}</p>
+  <p>Nombre actuel de participants = {{ conf.nbParticipants }}</p>
+}
